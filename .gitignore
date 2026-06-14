@@ -1,0 +1,6 @@
+# Ignore kubeconfig and local env
+.kube-config
+*.env
+
+# macOS
+.DS_Store
